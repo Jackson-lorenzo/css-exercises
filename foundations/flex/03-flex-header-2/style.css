@@ -12,6 +12,26 @@ body {
   background: white;
   border-bottom: 1px solid #ddd;
   box-shadow: 0 0 8px rgba(0,0,0,.1);
+  display: flex;
+  justify-content: space-between;
+}
+ul.links{
+  display: flex;
+  padding: 0 0 0 10px;
+  
+}
+.links li{
+  margin: 16px;
+}
+.left-part{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+}
+.right-part{
+  display: flex;
+  align-items: center;
 }
 
 .profile-image {
@@ -20,6 +40,7 @@ body {
   border-radius: 50%;
   width: 48px;
   height: 48px;
+  margin-left: 16px;
 }
 
 .logo {
